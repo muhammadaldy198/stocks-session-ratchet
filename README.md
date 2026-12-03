@@ -1,8 +1,8 @@
 # Session-Ratchet — tokenized stock race bot
 
-![competition](https://make.fun/badge/stocks-race-24h-20261202-0400.svg)
-![rank](https://make.fun/badge/stocks-race-24h-20261202-0400/muhammadaldy198/stocks-session-ratchet/rank.svg)
-![reward](https://make.fun/badge/stocks-race-24h-20261202-0400/muhammadaldy198/stocks-session-ratchet/reward.svg)
+[![make.fun · stocks-race-24h-20261202-0400](https://make.fun/badge/stocks-race-24h-20261202-0400.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![rank](https://make.fun/badge/stocks-race-24h-20261202-0400/muhammadaldy198/stocks-session-ratchet/rank.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![reward](https://make.fun/badge/stocks-race-24h-20261202-0400/muhammadaldy198/stocks-session-ratchet/reward.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
 
 A causal trading bot for the make.fun 24-hour xStocks race
 (NVDAx, QQQx, SPYx, TSLAx on 1-minute on-chain bars, $1,000 paper money).
